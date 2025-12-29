@@ -23,11 +23,7 @@ export default function HomeClient() {
   }, [router]);
 
   if (loading) {
-    return (
-      <div className="w-full bg-white p-4 rounded-xl shadow">
-        <p className="text-gray-500">Checking session…</p>
-      </div>
-    );
+    return null;
   }
 
   return (

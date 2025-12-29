@@ -98,7 +98,7 @@ export default function Tasks() {
   };
 
   if (loading) {
-    return <p className="text-purple-500">Loading tasks…</p>;
+    return null;
   }
 
   return (
